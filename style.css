@@ -1,0 +1,16 @@
+body{
+	background-color: beige;
+}
+
+h1{
+	background-color: white;
+	text-align: center;
+}
+
+table{
+	border: 1px solid;
+}
+
+th, td {
+  padding: 10px;
+}
